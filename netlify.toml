@@ -3,6 +3,10 @@
   command = "node scripts/inject-analytics.mjs"
   publish = "."
 
+# The site was building on a very old Node (about 12), where the build script failed. Pin a current LTS.
+[build.environment]
+  NODE_VERSION = "20"
+
 [[headers]]
   for = "/analytics/*.mjs"
   [headers.values]

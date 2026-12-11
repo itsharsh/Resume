@@ -1,7 +1,7 @@
 // Netlify build step: puts the Umami and GA4 IDs into index.html on production builds only.
 // Deploy previews and branch deploys keep the placeholders, which fail the ID check, so nothing loads there.
-import { readFileSync, writeFileSync } from "node:fs";
-import { fileURLToPath } from "node:url";
+import { readFileSync, writeFileSync } from "fs";
+import { fileURLToPath } from "url";
 
 export function inject(html, env) {
   const live = env.CONTEXT === "production";

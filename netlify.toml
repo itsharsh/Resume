@@ -1,0 +1,9 @@
+# Umami and GA4 IDs come from the Netlify env vars UMAMI_WEBSITE_ID and GA_MEASUREMENT_ID (Production only).
+[build]
+  command = "node scripts/inject-analytics.mjs"
+  publish = "."
+
+[[headers]]
+  for = "/analytics/*.mjs"
+  [headers.values]
+    Content-Type = "text/javascript; charset=utf-8"

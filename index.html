@@ -2,6 +2,11 @@
   <head>
     <meta http-equiv="content-type" content="text/html; charset=utf-8" />
     <title>Harsh's Resume</title>
+    <script type="module">
+      // Umami Cloud and Google Analytics 4. IDs are filled in by scripts/inject-analytics.mjs on production builds.
+      import { startThirdPartyAnalytics } from "/analytics/third-party-analytics.mjs";
+      startThirdPartyAnalytics({ umami: "__UMAMI_WEBSITE_ID__", ga: "__GA_MEASUREMENT_ID__" });
+    </script>
   </head>
   <body style="width: 100%; height: 100%; margin: 0;">
     <iframe
